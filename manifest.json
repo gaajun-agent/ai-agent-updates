@@ -1,6 +1,6 @@
 {
-  "version": "6.14.0",
-  "notes": "蜂群讨论组模式+自进化闭环：老大派活帮扶3轮、复盘提炼规则注入、数据回流归因（不含Key）",
+  "version": "6.15.0",
+  "notes": "蜂群模型兜底链：通义欠费自动切智谱→豆包→DeepSeek，主控也走兜底链，不含Key",
   "patchUrl": "https://raw.githubusercontent.com/gaajun-agent/ai-agent-updates/main/ai_agent_patch_latest.zip",
-  "sha256": "c08cc80a5e91ba334325e93c24023a0415196664f69c03ce0cf51d67bbe24365"
+  "sha256": "2d6df623606f67990dc425db52ad79b3e6775cf29d0889e0987bdd1358457ecc"
 }
