@@ -1,6 +1,6 @@
 {
-  "version": "6.13.0",
-  "notes": "蜂群实跑bug修复：模型名强制/视觉降级未验图/禁词不误杀/标题字数校验（不含Key）",
+  "version": "6.14.0",
+  "notes": "蜂群讨论组模式+自进化闭环：老大派活帮扶3轮、复盘提炼规则注入、数据回流归因（不含Key）",
   "patchUrl": "https://raw.githubusercontent.com/gaajun-agent/ai-agent-updates/main/ai_agent_patch_latest.zip",
-  "sha256": "c6687eec3e572a4ae99db4d06e6afc63c6a7621189c78e8ed60fef4530e54242"
+  "sha256": "c08cc80a5e91ba334325e93c24023a0415196664f69c03ce0cf51d67bbe24365"
 }
