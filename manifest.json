@@ -1,6 +1,6 @@
 {
-  "version": "6.15.0",
-  "notes": "蜂群模型兜底链：通义欠费自动切智谱→豆包→DeepSeek，主控也走兜底链，不含Key",
+  "version": "6.16.0",
+  "notes": "智能体讨论群：讨论组+蜂群合并单入口，用户发言插话，老大派活帮扶汇总，每岗实时进度+耗时，不含Key",
   "patchUrl": "https://raw.githubusercontent.com/gaajun-agent/ai-agent-updates/main/ai_agent_patch_latest.zip",
-  "sha256": "2d6df623606f67990dc425db52ad79b3e6775cf29d0889e0987bdd1358457ecc"
+  "sha256": "054f4bd228fb49bb1dc37c0b208e323dd05c56a1b51c9d01e2d877aa0ed5bc13"
 }
