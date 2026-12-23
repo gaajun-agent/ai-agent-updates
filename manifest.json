@@ -1,6 +1,6 @@
 {
-  "version": "6.16.0",
-  "notes": "智能体讨论群：讨论组+蜂群合并单入口，用户发言插话，老大派活帮扶汇总，每岗实时进度+耗时，不含Key",
+  "version": "6.17.0",
+  "notes": "智能体讨论群整页对话版式：主区域整页切换，顶部标题+每岗进度、消息流占满、底部输入框，不含Key",
   "patchUrl": "https://raw.githubusercontent.com/gaajun-agent/ai-agent-updates/main/ai_agent_patch_latest.zip",
-  "sha256": "054f4bd228fb49bb1dc37c0b208e323dd05c56a1b51c9d01e2d877aa0ed5bc13"
+  "sha256": "69035378774d2545e406cba0c82002263ef7add2cc17125805d4742ea91d1427"
 }
