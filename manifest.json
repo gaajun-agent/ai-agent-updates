@@ -1,6 +1,6 @@
 {
-  "version": "6.11.0",
-  "notes": "多智能体蜂群+自动更新（不含Key）",
+  "version": "6.12.0",
+  "notes": "蜂群支持产品图+参考视频（不含Key）",
   "patchUrl": "https://raw.githubusercontent.com/gaajun-agent/ai-agent-updates/main/ai_agent_patch_latest.zip",
-  "sha256": "9737be5f431bd88f3f138bae003bfd4d888a7d6721211831baf7043786d27b38"
+  "sha256": "1661e68733644f1d82070465278f17c608d92a3e9fc11383be4c7ac41598912f"
 }
