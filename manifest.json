@@ -1,6 +1,6 @@
 {
-  "version": "6.19.0",
-  "notes": "成熟智能体交互+单独命令：思考气泡、调用卡片、@模型/点数字人单独派活带附件、全屏拖拽、发送状态、快捷键，不含Key",
+  "version": "6.20.0",
+  "notes": "质量门禁+动态组队+美国模型优先（含Grok端口）：不达标换模型重做，视频豆包Seedance+助手双路、文案DeepSeek主力助手把关，不含Key",
   "patchUrl": "https://raw.githubusercontent.com/gaajun-agent/ai-agent-updates/main/ai_agent_patch_latest.zip",
-  "sha256": "c709ebbefc209a7d2543d2afebd2f7e259e041465b774661c31ff45d30ecdcc5"
+  "sha256": "9352f97309a6eb900dbedc8547e7caf63720c89fcea74f7ffa935f750ee59cd7"
 }
