@@ -1,6 +1,6 @@
 {
-  "version": "6.27.0",
-  "notes": "修空回复：主对话默认模型改智谱GLM（glm-4-flash免费可用）；Muse自定义端口降级标注「无接口勿选」，已选中的升级自动切智谱GLM（无则切其他可用模型），手动再选也会拦回并提示；发送前预检当前模型不可用自动切可用模型再发；模型返回空内容改明确报错不再显示空回复；对比模式排除Muse端口。累积含6.26全部，可从6.0直接导入。",
+  "version": "6.28.0",
+  "notes": "加本地视频执行链：更多功能新增本地视频处理，选本地视频逐个真处理——去豆包AI水印delogo（左上/右下区域%可调）、去原声音静音、遮原字幕带、错别字自动纠正（脚神/暖哄哄/中邦/护脉等可改）后重烧字幕（每行均分或粘SRT时间轴），内置引擎本机逐帧不上传，产物右侧产物页预览+下载保存；ffmpeg检测：桌面端有接口显示可用，无接口给winget安装引导与等价delogo命令。累积含6.27全部，可从6.0直接导入。",
   "patchUrl": "https://raw.githubusercontent.com/gaajun-agent/ai-agent-updates/main/ai_agent_patch_latest.zip",
-  "sha256": "ebeb83a6cab290c8e7a9c620c478209ead6b59cdb005058e62f10f6fdac9bc72"
+  "sha256": "d05399e1b77d8fa81c1c055e7da15abb6daacf144d44f00fad17b93e7d8080a9"
 }
