@@ -1,6 +1,6 @@
 {
-  "version": "6.17.0",
-  "notes": "智能体讨论群整页对话版式：主区域整页切换，顶部标题+每岗进度、消息流占满、底部输入框，不含Key",
+  "version": "6.18.0",
+  "notes": "讨论群附件发送修复+3D数字人流水线进度：挂图必发进气泡、运行中附件排队不丢，老大派活在前各岗数字人状态动画+连线流动光效，不含Key",
   "patchUrl": "https://raw.githubusercontent.com/gaajun-agent/ai-agent-updates/main/ai_agent_patch_latest.zip",
-  "sha256": "69035378774d2545e406cba0c82002263ef7add2cc17125805d4742ea91d1427"
+  "sha256": "7c347b65bbab5da75a725edb2c0f2c2b7bbf657cb73d300834f54588a10a110d"
 }
