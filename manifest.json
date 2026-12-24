@@ -1,6 +1,6 @@
 {
-  "version": "6.23.0",
-  "notes": "侧栏折叠简化+任务区放大",
+  "version": "6.24.0",
+  "notes": "修6.23代码泄漏到主区与布局挤压竖排（折叠脚本误追加到</html>后）；整体按Codex风格重排：干净侧栏、主区860px居中宽敞、顶栏简洁、输入框底部居中、科技感克制。累积含6.23全部，可从6.0直接导入。",
   "patchUrl": "https://raw.githubusercontent.com/gaajun-agent/ai-agent-updates/main/ai_agent_patch_latest.zip",
-  "sha256": "9fd18e348475d79c6379a44663318ee0ee429b768498167e5e44de6aa32badab"
+  "sha256": "bd72d40b376c9c9c8347a7c321c09f255017ca11cbbe7346e5d4f81b3f98ba26"
 }
