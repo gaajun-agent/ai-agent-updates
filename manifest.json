@@ -1,6 +1,6 @@
 {
-  "version": "6.20.0",
-  "notes": "质量门禁+动态组队+美国模型优先（含Grok端口）：不达标换模型重做，视频豆包Seedance+助手双路、文案DeepSeek主力助手把关，不含Key",
+  "version": "6.21.0",
+  "notes": "办公室3D数字人：讨论群每人坐在电脑前忙碌（桌子+显示器+椅子+咖啡杯），生成中双手打字+屏幕代码快速滚动+点头，思考中冒泡+代码慢滚，帮扶中举手挥手+橙色感叹号，完成双手举起+屏幕绿勾，失败拍桌+屏幕红叉，待命咖啡冒热气。状态联动真实进度（思考/生成/帮扶/完成/失败/待命+耗时），点数字人单独下命令不变。累积含6.20全部，可从6.0直接导入。",
   "patchUrl": "https://raw.githubusercontent.com/gaajun-agent/ai-agent-updates/main/ai_agent_patch_latest.zip",
-  "sha256": "9352f97309a6eb900dbedc8547e7caf63720c89fcea74f7ffa935f750ee59cd7"
+  "sha256": "2f2e0c0033f841a52f6bd88dd123273d39a3bc21f8432c2029ce5e289c2b1716"
 }
