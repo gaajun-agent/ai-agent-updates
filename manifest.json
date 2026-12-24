@@ -1,6 +1,6 @@
 {
-  "version": "6.22.0",
-  "notes": "定时任务开放+科技感UI：助理页新增聚水潭危险库存日报卡，每天8:30客户端弹窗提醒（开着才弹、过点补弹、稍后30分钟），点采集复制桌面库存工具路径并说明点采集全部预设，定时设置可改时间/路径/开关；UI玻璃拟态+渐变光效+细线网格背景+发光边框+现代字体层级，功能保留。累积含6.21全部，可从6.0直接导入。",
+  "version": "6.23.0",
+  "notes": "侧栏折叠简化+任务区放大",
   "patchUrl": "https://raw.githubusercontent.com/gaajun-agent/ai-agent-updates/main/ai_agent_patch_latest.zip",
-  "sha256": "e46ca93ca1b3cee17b34b688a33423127885c6e0695cf40580cb4f070c7a745f"
+  "sha256": "9fd18e348475d79c6379a44663318ee0ee429b768498167e5e44de6aa32badab"
 }
