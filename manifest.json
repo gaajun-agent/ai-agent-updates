@@ -1,6 +1,6 @@
 {
-  "version": "6.18.0",
-  "notes": "讨论群附件发送修复+3D数字人流水线进度：挂图必发进气泡、运行中附件排队不丢，老大派活在前各岗数字人状态动画+连线流动光效，不含Key",
+  "version": "6.19.0",
+  "notes": "成熟智能体交互+单独命令：思考气泡、调用卡片、@模型/点数字人单独派活带附件、全屏拖拽、发送状态、快捷键，不含Key",
   "patchUrl": "https://raw.githubusercontent.com/gaajun-agent/ai-agent-updates/main/ai_agent_patch_latest.zip",
-  "sha256": "7c347b65bbab5da75a725edb2c0f2c2b7bbf657cb73d300834f54588a10a110d"
+  "sha256": "c709ebbefc209a7d2543d2afebd2f7e259e041465b774661c31ff45d30ecdcc5"
 }
